@@ -1,0 +1,158 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--espresso);
+  color: var(--ivory);
+  border-bottom: 1px solid rgba(226, 201, 138, 0.45);
+}
+
+.bar {
+  width: min(var(--wrap), calc(100% - 2.5rem));
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  padding: 0.7rem 0;
+}
+
+.brand {
+  color: var(--ivory);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.brand:hover {
+  color: var(--ivory);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.phone {
+  color: var(--ivory);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.2rem;
+}
+
+.phone:hover {
+  color: var(--gold-line);
+}
+
+.quote {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--gold-bright);
+  color: var(--espresso);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.quote:hover {
+  background: var(--gold-line);
+  color: var(--espresso);
+}
+
+.menuBtn {
+  min-height: 2.75rem;
+  min-width: 4.5rem;
+  border: 1px solid rgba(247, 243, 234, 0.5);
+  background: transparent;
+  color: var(--ivory);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.menuBtn:hover {
+  border-color: var(--gold-line);
+  color: var(--gold-line);
+}
+
+.nav {
+  display: none;
+  flex-basis: 100%;
+  padding-bottom: 0.4rem;
+}
+
+.open {
+  display: block;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem 0 0.2rem;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--ivory);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.link:hover,
+.current {
+  color: var(--gold-line);
+  border-bottom-color: var(--gold-line);
+}
+
+@media (min-width: 1100px) {
+  .bar {
+    flex-wrap: nowrap;
+    gap: 1.25rem;
+  }
+
+  .brand {
+    margin-right: 0;
+  }
+
+  .menuBtn {
+    display: none;
+  }
+
+  .nav,
+  .open {
+    display: block;
+    flex: 1;
+    flex-basis: auto;
+    padding: 0;
+  }
+
+  .list {
+    display: flex;
+    align-items: center;
+    gap: 0.15rem 1rem;
+    padding: 0;
+  }
+
+  .link {
+    min-height: 2.5rem;
+    font-size: 0.95rem;
+  }
+
+  .actions {
+    margin-left: auto;
+  }
+}

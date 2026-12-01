@@ -1,0 +1,150 @@
+.form {
+  display: grid;
+  gap: 0.95rem;
+  margin-top: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 1.2rem;
+}
+
+.row {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+}
+
+.field span,
+.legend {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid #8a7b68;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  padding: 0.7rem 0.75rem;
+  border-radius: 0;
+  min-height: 2.75rem;
+}
+
+.field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  outline: 3px solid var(--gold-deep);
+  outline-offset: 1px;
+  border-color: var(--gold-deep);
+  box-shadow: none;
+}
+
+.invalid {
+  border-color: var(--danger) !important;
+}
+
+.error {
+  color: var(--danger);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.radios {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.75rem;
+  font-weight: 600;
+}
+
+.choice input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--espresso);
+}
+
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.submit {
+  justify-self: start;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.2rem;
+  background: var(--espresso);
+  color: var(--ivory);
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: var(--espresso-2);
+}
+
+.submit:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.success,
+.alert {
+  margin: 0;
+  padding: 0.8rem 0.85rem;
+  font-weight: 600;
+}
+
+.success {
+  background: #e7f2ea;
+  color: var(--ok);
+  border: 1px solid #b7d4c2;
+}
+
+.alert {
+  background: #f8ece8;
+  color: var(--danger);
+  border: 1px solid #e3c2ba;
+}
+
+.privacy {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+@media (min-width: 720px) {
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form {
+    padding: 1.4rem;
+  }
+}

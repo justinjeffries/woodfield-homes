@@ -1,0 +1,132 @@
+:root {
+  --espresso: #1c160e;
+  --espresso-2: #2a2318;
+  --ivory: #f7f3ea;
+  --ivory-2: #efe6d6;
+  --paper: #fffcf7;
+  --gold: #8f774b;
+  --gold-deep: #5c4520;
+  --gold-bright: #c4ae80;
+  --gold-line: #e2c98a;
+  --ink: #1c160e;
+  --ink-soft: #4a433a;
+  --line: rgba(28, 22, 14, 0.14);
+  --danger: #8c2f24;
+  --ok: #1f5c38;
+  --serif: var(--font-serif), "Palatino Linotype", Palatino, "Times New Roman", serif;
+  --sans: var(--font-sans), "Segoe UI", Helvetica, Arial, sans-serif;
+  --display: var(--font-display), "Palatino Linotype", Palatino, serif;
+  --header-offset: 5.5rem;
+  --wrap: 72rem;
+  --shadow: 0 18px 40px rgba(28, 22, 14, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: var(--espresso);
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 5vw, 3.7rem);
+}
+
+h2 {
+  font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--gold-deep);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--espresso);
+}
+
+a[href^="tel:"] {
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold-line);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--espresso);
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  z-index: 80;
+  transform: translateY(-140%);
+  background: var(--ivory);
+  color: var(--espresso);
+  padding: 0.7rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

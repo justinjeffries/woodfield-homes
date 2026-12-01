@@ -1,0 +1,80 @@
+import { site } from "@/lib/site";
+
+const areaServed = [
+  { "@type": "City", name: "Louisville", containedInPlace: { "@type": "State", name: "Kentucky" } },
+  { "@type": "AdministrativeArea", name: "Oldham County", containedInPlace: { "@type": "State", name: "Kentucky" } },
+  { "@type": "City", name: "Shelbyville", containedInPlace: { "@type": "State", name: "Kentucky" } },
+  { "@type": "AdministrativeArea", name: "Northern Kentucky" },
+  { "@type": "AdministrativeArea", name: "Southern Indiana" },
+];
+
+export function businessJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": ["HomeAndConstructionBusiness", "GeneralContractor"],
+    "@id": `${site.url}/#business`,
+    name: site.legalName,
+    alternateName: site.name,
+    description: site.description,
+    url: site.url,
+    telephone: site.phoneTel,
+    image: `${site.url}/images/sage-craftsman-home.jpg`,
+    slogan: site.tagline,
+    foundingDate: site.foundingDate,
+    founder: site.founders.map((name) => ({ "@type": "Person", name })),
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: site.street,
+      addressLocality: site.city,
+      addressRegion: site.region,
+      postalCode: site.postalCode,
+      addressCountry: site.country,
+    },
+    areaServed,
+    sameAs: [site.facebook, site.houzz, site.bbb],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Woodfield Homes services",
+      itemListElement: [
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Home construction",
+            description:
+              "Pre-planned homes, custom homes, barndos, additions, finished basements, and remodeling.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Residential concrete",
+            description: "Driveways, patios, sidewalks, and other residential flatwork.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Disaster recovery",
+            description:
+              "Fire, smoke, water, mold, and storm damage cleanup and reconstruction, with insurance-claim help. A new offering.",
+          },
+        },
+      ],
+    },
+  };
+}
+
+export function serviceJsonLd(name: string, description: string, path: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name,
+    description,
+    url: `${site.url}${path}`,
+    provider: { "@id": `${site.url}/#business` },
+    areaServed,
+  };
+}
