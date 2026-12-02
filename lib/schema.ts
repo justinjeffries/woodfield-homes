@@ -1,11 +1,19 @@
 import { site } from "@/lib/site";
 
 const areaServed = [
-  { "@type": "City", name: "Louisville", containedInPlace: { "@type": "State", name: "Kentucky" } },
-  { "@type": "AdministrativeArea", name: "Oldham County", containedInPlace: { "@type": "State", name: "Kentucky" } },
-  { "@type": "City", name: "Shelbyville", containedInPlace: { "@type": "State", name: "Kentucky" } },
-  { "@type": "AdministrativeArea", name: "Northern Kentucky" },
-  { "@type": "AdministrativeArea", name: "Southern Indiana" },
+  {
+    "@type": "GeoCircle",
+    name: "Greater Louisville, within about 100 miles of Sellersburg, Indiana",
+    geoMidpoint: {
+      "@type": "GeoCoordinates",
+      latitude: 38.3812,
+      longitude: -85.755,
+      name: "Sellersburg, Indiana",
+    },
+    geoRadius: 160934,
+  },
+  { "@type": "AdministrativeArea", name: "Kentucky" },
+  { "@type": "AdministrativeArea", name: "Indiana" },
 ];
 
 export function businessJsonLd() {

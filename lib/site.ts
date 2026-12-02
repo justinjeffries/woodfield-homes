@@ -3,7 +3,9 @@ export const site = {
   legalName: "Woodfield Homes, Inc.",
   tagline: "Crafted with Integrity. Built for Life.",
   description:
-    "Founder-led builder in Crestwood, Kentucky. Pre-planned and custom homes, barndos, residential concrete, and fire and water restoration. Building since 1994.",
+    "Founder-led builder in Crestwood, Kentucky, serving greater Louisville and communities within about 100 miles of Sellersburg, Indiana. Homes, barndos, concrete, and fire and water restoration since 1994.",
+  serviceArea:
+    "Serving greater Louisville and communities within about 100 miles of Sellersburg, Indiana, across Kentucky and Southern Indiana.",
   phoneDisplay: "(502) 817-3915",
   phoneTel: "+15028173915",
   street: "6452 W Highway 146",
@@ -17,12 +19,20 @@ export const site = {
   bbb: "https://www.bbb.org/us/ky/crestwood/profile/home-builders/woodfield-homes-inc-0402-10002068",
   foundingDate: "1994-01-01",
   founders: ["Ron Fonk", "Donna Fonk"] as const,
-  areas: [
+  exampleCommunities: [
     "Louisville",
-    "Oldham County",
+    "Sellersburg",
+    "Jeffersonville",
+    "New Albany",
+    "Crestwood",
+    "La Grange",
     "Shelbyville",
-    "Northern Kentucky",
-    "Southern Indiana",
+    "Elizabethtown",
+    "Bardstown",
+    "Frankfort",
+    "Lexington",
+    "Madison, IN",
+    "Columbus, IN",
   ] as const,
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://woodfieldhomes.com").replace(
     /\/$/,

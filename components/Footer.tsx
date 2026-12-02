@@ -13,6 +13,7 @@ export function Footer() {
           </Link>
           <p className={styles.tagline}>{site.tagline}</p>
           <p className={styles.muted}>Building since 1994. Founded by Ron and Donna Fonk.</p>
+          <p className={styles.muted}>{site.serviceArea}</p>
         </div>
         <div>
           <h2>Visit</h2>

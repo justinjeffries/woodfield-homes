@@ -10,7 +10,7 @@ import styles from "@/components/site.module.css";
 
 export const metadata = pageMeta(
   "Driveways, Patios & Sidewalks | Woodfield Homes",
-  "Residential driveways, patios, sidewalks, and flatwork from Woodfield Homes in Crestwood, Kentucky. Schedule a pour in the Louisville area.",
+  "Driveways, patios, sidewalks, and flatwork from Woodfield Homes. Serving greater Louisville and communities within about 100 miles of Sellersburg, Indiana.",
   "/residential-concrete",
 );
 
@@ -39,6 +39,7 @@ export default function ConcretePage() {
             Call {site.phoneDisplay}
           </a>
         </div>
+        <p className={styles.noteLight}>{site.serviceArea}</p>
       </PageHero>
 
       <section className={styles.section} aria-labelledby="menu-title">

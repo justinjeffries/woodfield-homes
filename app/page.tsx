@@ -234,23 +234,19 @@ export default function HomePage() {
         <div className={styles.wrap}>
           <div className={styles.sectionHead}>
             <p className={styles.eyebrow}>Where we build</p>
-            <h2 id="area-title">Based in Crestwood. Working across the region.</h2>
+            <h2 id="area-title">Based in Crestwood. Working across greater Louisville.</h2>
             <p className={styles.lede}>
-              {site.legalName} is at {site.street}, {site.city}, {site.region} {site.postalCode}.
-              The company builds for Louisville, Oldham County, Shelbyville, Northern Kentucky, and
-              Southern Indiana.
+              {site.legalName} is at {site.street}, {site.city}, {site.region} {site.postalCode}.{" "}
+              {site.serviceArea}
             </p>
           </div>
           <ul className={styles.areaList}>
-            {site.areas.map((area) => (
-              <li key={area}>{area}</li>
+            {site.exampleCommunities.map((place) => (
+              <li key={place}>{place}</li>
             ))}
           </ul>
           <p className={styles.note}>
-            <span className={styles.tbd}>
-              [A county-by-county list, and any difference between homes, concrete, and disaster
-              recovery, is TBD.]
-            </span>
+            These towns are examples inside that radius, not a complete list.
           </p>
         </div>
       </section>

@@ -5,7 +5,7 @@ import styles from "@/components/site.module.css";
 
 export const metadata = pageMeta(
   "Contact Woodfield Homes | Crestwood, KY",
-  "Call Woodfield Homes at (502) 817-3915 or request a quote. 6452 W Highway 146, Crestwood, KY 40014. Homes, concrete, and disaster recovery.",
+  "Call Woodfield Homes at (502) 817-3915. 6452 W Highway 146, Crestwood, KY 40014. Serving greater Louisville within about 100 miles of Sellersburg, Indiana.",
   "/contact",
 );
 
@@ -43,8 +43,10 @@ export default function ContactPage() {
                 <dd className={styles.tbd}>[License number TBD]</dd>
               </div>
             </dl>
+            <p className={styles.note}>{site.serviceArea}</p>
             <p className={styles.note}>
-              Serving {site.areas.join(", ")}.
+              Examples in that radius include {site.exampleCommunities.join(", ")}. That is not a
+              complete list of towns.
             </p>
             <p className={styles.note}>
               <a href={mapsUrl()} rel="noopener noreferrer">

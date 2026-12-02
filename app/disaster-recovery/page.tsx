@@ -8,7 +8,7 @@ import styles from "@/components/site.module.css";
 
 export const metadata = pageMeta(
   "Fire & Water Damage Restoration | Woodfield Homes",
-  "Fire, smoke, water, mold, and storm damage help from Woodfield Homes, including cleanup, reconstruction, and insurance-claim support. A new service.",
+  "Fire, smoke, water, mold, and storm restoration from Woodfield Homes, including cleanup, reconstruction, and insurance-claim help. Serving greater Louisville within about 100 miles of Sellersburg, Indiana.",
   "/disaster-recovery",
 );
 
@@ -83,8 +83,8 @@ export default function DisasterPage() {
           </Link>
         </div>
         <p className={styles.noteLight}>
-          <span className={styles.tbdLight}>[Response hours TBD]</span> This page does not promise 24/7
-          service or an arrival window.
+          {site.serviceArea} <span className={styles.tbdLight}>[Response hours TBD]</span> This page
+          does not promise 24/7 service or an arrival window.
         </p>
       </PageHero>
 
@@ -189,8 +189,9 @@ export default function DisasterPage() {
               <p className={styles.tbd}>[Restoration insurance and bonding TBD]</p>
             </li>
             <li>
-              <h3>Hours and response area</h3>
-              <p className={styles.tbd}>[Hours, including nights and weekends, TBD] [Response area for emergency calls TBD]</p>
+              <h3>Hours</h3>
+              <p className={styles.tbd}>[Hours, including nights and weekends, TBD]</p>
+              <p>Emergency calls use the same area as the rest of the company: {site.serviceArea}</p>
             </li>
             <li>
               <h3>Project photos</h3>

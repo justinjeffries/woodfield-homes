@@ -6,11 +6,12 @@ import { Testimonials } from "@/components/Testimonials";
 import { constructionGallery, photos } from "@/lib/images";
 import { pageMeta } from "@/lib/meta";
 import { serviceJsonLd } from "@/lib/schema";
+import { site } from "@/lib/site";
 import styles from "@/components/site.module.css";
 
 export const metadata = pageMeta(
-  "Pre-Planned and Custom Homes | Woodfield Homes, Oldham County",
-  "Pre-planned homes, custom builds, and barndos from Woodfield Homes in Crestwood, plus additions, basements, and remodeling. Meet Ron and Donna Fonk.",
+  "Pre-Planned and Custom Homes | Woodfield Homes",
+  "Pre-planned homes, custom builds, and barndos from Woodfield Homes, plus additions, basements, and remodeling. Serving greater Louisville within about 100 miles of Sellersburg, Indiana.",
   "/home-construction",
 );
 
@@ -62,6 +63,7 @@ export default function HomeConstructionPage() {
             Get a quote
           </Link>
         </div>
+        <p className={styles.noteLight}>{site.serviceArea}</p>
       </PageHero>
 
       <section className={styles.section} aria-labelledby="planned-title">
