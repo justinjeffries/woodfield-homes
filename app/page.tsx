@@ -18,7 +18,7 @@ const serviceCards = [
   {
     num: "01",
     title: "Home construction",
-    body: "Pre-planned floor plans, custom homes, and barndo builds, plus additions, finished basements, and remodeling. You work with the founders from the first meeting through closing.",
+    body: "Pre-planned floor plans, custom homes, and barndo builds, on your lot, on a lot we sell, or as a move-in-ready spec home. You work with the founders from the first meeting through closing.",
     href: "/home-construction",
     label: "Explore home construction",
   },
@@ -109,9 +109,9 @@ export default function HomePage() {
             <p className={styles.eyebrow}>Pre-planned homes</p>
             <h2 id="plans-title">Start with a plan. Make it yours.</h2>
             <p className={styles.lede}>
-              Begin with a pre-planned home, then shape it to the lot and the way you live. Custom
-              design, including barndos, is the path when you want a house that is not on the list
-              yet. Computer-aided design keeps the drawings and the budget in the same conversation.
+              Begin with a pre-planned home, then shape it to the lot and the way you live. Bring
+              your own plans, or we&apos;ll design a custom plan with you. Barndos are part of that
+              custom work.
             </p>
           </div>
           <div className={styles.planGrid}>
@@ -131,16 +131,14 @@ export default function HomePage() {
                 Porch-front homes with gathering rooms below and bedrooms above. Elevations in the
                 project photos run from brick colonials to stone and siding.
               </p>
-              <p className={styles.tbd}>[Plan drawings TBD]</p>
             </article>
             <article className={styles.plan}>
               <p className={styles.kicker}>Barndo and custom</p>
               <h3>Built around your list</h3>
               <p>
-                Bring your own plans, or design with us. Barndo work is part of the practice,
-                including a custom barndo of about 5,000 square feet.
+                Bring your own plans, or we&apos;ll design a custom plan with you. Barndo work is
+                part of that, including a custom barndo of about 5,000 square feet.
               </p>
-              <p className={styles.tbd}>[Barndo plan set TBD]</p>
             </article>
           </div>
           <p className={styles.note}>

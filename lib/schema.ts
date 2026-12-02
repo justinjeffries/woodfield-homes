@@ -50,7 +50,7 @@ export function businessJsonLd() {
             "@type": "Service",
             name: "Home construction",
             description:
-              "Pre-planned homes, custom homes, barndos, additions, finished basements, and remodeling.",
+              "Pre-planned homes, custom plans designed with the client or built from the client’s own plans, and barndos. Built on the customer’s lot, on a lot Woodfield sells, or as a spec home, plus additions, finished basements, and remodeling.",
           },
         },
         {
