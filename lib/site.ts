@@ -3,7 +3,7 @@ export const site = {
   legalName: "Woodfield Homes, Inc.",
   tagline: "Crafted with Integrity. Built for Life.",
   description:
-    "Founder-led builder in Crestwood, Kentucky, serving greater Louisville and communities within about 100 miles of Sellersburg, Indiana. Homes, barndos, concrete, and fire and water restoration since 1994.",
+    "Builder in Crestwood, Kentucky, serving greater Louisville and communities within about 100 miles of Sellersburg, Indiana. Homes, barndos, concrete, and fire and water restoration since 1994.",
   serviceArea:
     "Serving greater Louisville and communities within about 100 miles of Sellersburg, Indiana, across Kentucky and Southern Indiana.",
   phoneDisplay: "(502) 817-3915",
@@ -20,7 +20,7 @@ export const site = {
     "https://www.houzz.com/professionals/design-build-firms/woodfield-homes-pfvwus-pf~26078347",
   bbb: "https://www.bbb.org/us/ky/crestwood/profile/home-builders/woodfield-homes-inc-0402-10002068",
   foundingDate: "1994-01-01",
-  founders: ["Ron Fonk", "Donna Fonk"] as const,
+  owner: "Bryant Layman",
   exampleCommunities: [
     "Louisville",
     "Sellersburg",

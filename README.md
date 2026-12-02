@@ -1,6 +1,6 @@
 # Woodfield Homes
 
-Intro lead-generation site for Woodfield Homes, Inc., a founder-led builder in Crestwood, Kentucky. Five pages, no CMS: home, home construction, residential concrete, disaster recovery, and contact.
+Intro lead-generation site for Woodfield Homes, Inc., a builder in Crestwood, Kentucky. Bryant Layman is the owner. Five pages, no CMS: home, home construction, residential concrete, disaster recovery, and contact.
 
 Tagline: Crafted with Integrity. Built for Life.
 

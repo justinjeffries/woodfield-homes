@@ -17,8 +17,8 @@ export const metadata = pageMeta(
 
 const steps = [
   {
-    title: "Meet with Ron and Donna",
-    body: "Talk through the home, the lot, and the budget with the founders before anything is drawn for good.",
+    title: "Talk through the project",
+    body: "Start with the home, the lot, and the budget before anything is drawn for good. Bryant Layman is the owner.",
   },
   {
     title: "Choose a direction",
@@ -34,7 +34,7 @@ const steps = [
   },
   {
     title: "Close, then stay for the warranty",
-    body: "The founders stay through closing and the warranty period. The written warranty terms are still being confirmed.",
+    body: "Woodfield stays through closing and the warranty period. The written warranty terms are still being confirmed.",
   },
 ];
 
@@ -221,7 +221,7 @@ export default function HomeConstructionPage() {
         <div className={styles.wrap}>
           <div className={styles.sectionHead}>
             <p className={styles.eyebrow}>Client notes</p>
-            <h2 id="notes-title">From families who built with Ron.</h2>
+            <h2 id="notes-title">From families who have built with Woodfield.</h2>
           </div>
           <Testimonials />
           <div className={styles.actions}>

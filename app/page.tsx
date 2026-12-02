@@ -18,7 +18,7 @@ const serviceCards = [
   {
     num: "01",
     title: "Home construction",
-    body: "Pre-planned floor plans, custom homes, and barndo builds, on your lot, on a lot we sell, or as a move-in-ready spec home. You work with the founders from the first meeting through closing.",
+    body: "Pre-planned floor plans, custom homes, and barndo builds, on your lot, on a lot we sell, or as a move-in-ready spec home. Woodfield stays with the job from the first meeting through closing.",
     href: "/home-construction",
     label: "Explore home construction",
   },
@@ -59,10 +59,9 @@ export default function HomePage() {
           </p>
           <h1 id="hero-title">{site.tagline}</h1>
           <p className={styles.ledeLight}>
-            Woodfield Homes, Inc. is the builder Ron and Donna Fonk started for families who want a
-            pre-planned home, a custom build, or a barndo, with the founders on the job from the first
-            meeting through the warranty. Residential concrete and fire-and-water restoration sit with
-            that same company.
+            Woodfield Homes, Inc. builds pre-planned homes, custom homes, and barndos, and stays with
+            the job from the first meeting through the warranty. {site.owner} is the owner. Residential
+            concrete and fire-and-water restoration sit with the same company.
           </p>
           <div className={styles.actions}>
             <Link className={styles.btnGold} href="/home-construction">
@@ -172,14 +171,14 @@ export default function HomePage() {
             <p className={styles.eyebrow}>Why Woodfield</p>
             <h2 id="why-title">You will know who is building your home.</h2>
             <p className={styles.lede}>
-              The company grew from a plain aim: keep the client’s concerns at the top of the list,
-              and do not trade craftsmanship for a faster schedule. Ron and Donna Fonk stay with a
+              {site.owner} owns Woodfield Homes. The company keeps the client’s concerns at the top of
+              the list, and does not trade craftsmanship for a faster schedule. Woodfield stays with a
               project from the first meeting through construction, closing, and the warranty period.
             </p>
             <ul className={styles.whyList}>
               <li>
-                <strong>Founder-led</strong>
-                <span>One call reaches the people responsible for the work.</span>
+                <strong>One company</strong>
+                <span>One call reaches Woodfield, and {site.owner} is the owner.</span>
               </li>
               <li>
                 <strong>Craft, managed</strong>

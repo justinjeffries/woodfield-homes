@@ -29,7 +29,11 @@ export function businessJsonLd() {
     image: `${site.url}/images/sage-craftsman-home.jpg`,
     slogan: site.tagline,
     foundingDate: site.foundingDate,
-    founder: site.founders.map((name) => ({ "@type": "Person", name })),
+    founder: {
+      "@type": "Person",
+      name: site.owner,
+      jobTitle: "Owner",
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: site.street,

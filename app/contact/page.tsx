@@ -19,7 +19,7 @@ export default function ContactPage() {
             <h1 id="contact-title">Talk with Woodfield directly.</h1>
             <p className={styles.lede}>
               A pre-planned home, a custom or barndo build, a concrete project, or help after a
-              loss. You will hear back from the company, not from a call center.
+              loss. {site.owner} is the owner. You will hear back from the company, not from a call center.
             </p>
             <address className={styles.address}>
               <strong>{site.legalName}</strong>

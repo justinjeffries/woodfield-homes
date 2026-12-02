@@ -3,6 +3,8 @@
 // and one Houzz review (Felecia Holmes, January 2013). These are paraphrases
 // of the published themes, not newly collected quotations. Do not present
 // them as cleared marketing quotes until the clients confirm permission.
+// Personal names of people no longer with the company are omitted. Do not
+// attribute these notes to Bryant Layman.
 
 export type Testimonial = {
   name: string;
@@ -15,19 +17,19 @@ export const testimonials: Testimonial[] = [
     name: "Troy Dobbs",
     source: "Previously published on woodfieldhomes.com",
     summary:
-      "A first-time build with Ron. He wrote about honesty, professionalism, financial integrity, flexibility, calls returned, and being encouraged to take part in the decisions.",
+      "A first-time build with Woodfield. The note described honesty, professionalism, financial integrity, flexibility, calls returned, and being encouraged to take part in the decisions.",
   },
   {
     name: "Matthew & Amy Cheek",
     source: "Previously published on woodfieldhomes.com",
     summary:
-      "The agreed price was honored, and issues were repaired without complaint. They described Ron’s personal integrity. The same note also appeared on the company’s contact page.",
+      "The agreed price was honored, and issues were repaired without complaint. They wrote about personal integrity. The same note also appeared on the company’s contact page.",
   },
   {
     name: "The Galvans",
     source: "Previously published on woodfieldhomes.com",
     summary:
-      "They interviewed about seven builders and chose Ron for budget transparency and frequent meetings at the site. They moved in at the end of February 2000.",
+      "They interviewed about seven builders and chose Woodfield for budget transparency and frequent meetings at the site. They moved in at the end of February 2000.",
   },
   {
     name: "Felecia Holmes",
