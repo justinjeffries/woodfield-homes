@@ -32,7 +32,7 @@ const serviceCards = [
   {
     num: "03",
     title: "Disaster recovery",
-    body: "A new service for fire, smoke, water, mold, and storm damage: cleanup, reconstruction, and help organizing an insurance claim.",
+    body: "Water removal and drying, fire and smoke cleanup, mold remediation, storm damage, board-up and tarping, contents cleaning, and rebuilding. In-house, 24/7, and we work directly with your insurance company.",
     href: "/disaster-recovery",
     label: "See disaster recovery",
   },
@@ -97,8 +97,8 @@ export default function HomePage() {
             ))}
           </ul>
           <p className={styles.note}>
-            Disaster recovery is new. Certifications, response hours, and a 24/7 promise are not
-            claimed here. <span className={styles.tbd}>[Response hours TBD]</span>
+            Disaster recovery emergencies are answered 24/7. <span className={styles.tbd}>[Hours TBD]</span>{" "}
+            for ordinary office visits.
           </p>
         </div>
       </section>

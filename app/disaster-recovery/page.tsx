@@ -6,203 +6,154 @@ import { serviceJsonLd } from "@/lib/schema";
 import { site } from "@/lib/site";
 import styles from "@/components/site.module.css";
 
+const services = [
+  {
+    title: "Water removal and drying",
+    body: "Standing water is removed and the structure is dried after a leak, overflow, or flood.",
+  },
+  {
+    title: "Fire and smoke cleanup",
+    body: "Smoke and fire residue are cleaned from the house after a fire.",
+  },
+  {
+    title: "Mold remediation",
+    body: "Mold is remediated as part of the same in-house restoration work.",
+  },
+  {
+    title: "Storm damage",
+    body: "Homes opened up or soaked by a storm are secured and put back in order.",
+  },
+  {
+    title: "Board-up and tarping",
+    body: "Openings are boarded and roofs are tarped so the weather stays out.",
+  },
+  {
+    title: "Contents cleaning",
+    body: "Belongings that can be saved are cleaned, not only the structure around them.",
+  },
+  {
+    title: "Rebuilding and reconstruction",
+    body: "The same team rebuilds the home after the emergency work is done.",
+  },
+];
+
+const emergencyHours = {
+  "@type": "OpeningHoursSpecification",
+  name: "Emergency disaster recovery, 24 hours a day",
+  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  opens: "00:00",
+  closes: "23:59",
+};
+
 export const metadata = pageMeta(
-  "Fire & Water Damage Restoration | Woodfield Homes",
-  "Fire, smoke, water, mold, and storm restoration from Woodfield Homes, including cleanup, reconstruction, and insurance-claim help. Serving greater Louisville within about 100 miles of Sellersburg, Indiana.",
+  "24/7 Fire & Water Damage Restoration | Woodfield Homes",
+  "24/7 in-house disaster recovery from Woodfield Homes: water removal and drying, fire and smoke cleanup, mold remediation, storm damage, board-up and tarping, contents cleaning, and rebuilding. We work directly with insurance companies. Serving greater Louisville within about 100 miles of Sellersburg, Indiana.",
   "/disaster-recovery",
 );
-
-const groups = [
-  {
-    title: "Water",
-    body: "Standing-water removal, structural drying, cleanup after overflows and floods, contents handling, and the repairs that follow.",
-  },
-  {
-    title: "Fire and smoke",
-    body: "Board-up and roof tarping, drying after firefighting, removal of damaged material, smoke and soot cleaning, odor treatment, and contents handling.",
-  },
-  {
-    title: "Mold",
-    body: "Inspection, containment, air filtration, removal of materials that cannot stay, cleaning, and the restoration that comes after.",
-  },
-  {
-    title: "Storm",
-    body: "Board-up, tarping, debris removal, and water mitigation after weather has opened the house.",
-  },
-  {
-    title: "Cleanup",
-    body: "Cleaning of the structure and the contents that can be saved after fire, water, or smoke, including odor removal.",
-  },
-  {
-    title: "Reconstruction",
-    body: "Rebuilding toward pre-loss condition with the same construction practice that has built and remodeled Woodfield homes since 1994.",
-  },
-];
-
-const steps = [
-  {
-    title: "Assess",
-    body: "Walk the house, photograph what happened, and agree on what has to be secured before anything is rebuilt.",
-  },
-  {
-    title: "Secure",
-    body: "Board-up, tarping, and stopping further water where that work is part of the job.",
-  },
-  {
-    title: "Clean",
-    body: "Remove what cannot be saved, dry what can, and clean the surfaces and contents that should stay.",
-  },
-  {
-    title: "Restore",
-    body: "Repair and rebuild toward the home you had, with Woodfield’s construction team carrying the work through.",
-  },
-];
 
 export default function DisasterPage() {
   return (
     <main id="main">
       <JsonLd
         data={serviceJsonLd(
-          "Fire and water damage restoration",
-          "A new Woodfield Homes service for residential fire, smoke, water, mold, and storm damage, including cleanup, reconstruction, and insurance-claim help.",
+          "Disaster recovery",
+          "In-house emergency service, available 24/7: water removal and drying, fire and smoke cleanup, mold remediation, storm damage, board-up and tarping, contents cleaning, and rebuilding. Woodfield works directly with insurance companies and helps homeowners with claims. One team from the first call to the final rebuild.",
           "/disaster-recovery",
+          { hoursAvailable: emergencyHours },
         )}
       />
       <PageHero
-        eyebrow="New service · Disaster recovery"
-        title="Fire and water damage, then the rebuild."
-        lede="When a house takes on water, smoke, or storm damage, Woodfield can help you stabilize it and rebuild it. This offering is new. It does not come with a long public track record, a certification we have not published, or a round-the-clock promise."
+        eyebrow="Disaster recovery · 24/7"
+        title="From the first call to the final rebuild."
+        lede="Water, fire and smoke, mold, and storm damage are handled in-house. One Woodfield team stays on the job from the emergency through the reconstruction, and works directly with your insurance company on the claim."
         path="Disaster Recovery"
       >
-        <div className={styles.actions}>
-          <a className={styles.btnGold} href={`tel:${site.phoneTel}`}>
-            Call {site.phoneDisplay}
-          </a>
-          <Link className={styles.btnGhost} href="/contact#quote">
-            Request a consult
-          </Link>
-        </div>
-        <p className={styles.noteLight}>
-          {site.serviceArea} <span className={styles.tbdLight}>[Response hours TBD]</span> This page
-          does not promise 24/7 service or an arrival window.
-        </p>
+        <p className={styles.noteLight}>{site.serviceArea}</p>
       </PageHero>
+
+      <section className={styles.cta} aria-labelledby="emergency-title">
+        <div className={styles.wrap}>
+          <p className={styles.eyebrowLight}>Emergencies</p>
+          <h2 id="emergency-title">Available 24/7 for emergencies.</h2>
+          <p className={styles.ledeLight}>
+            Call{" "}
+            <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
+            . A person at Woodfield answers emergency disaster calls any hour. This is not an
+            arrival-time promise, and ordinary office visits are still{" "}
+            <span className={styles.tbdLight}>[Hours TBD]</span>.
+          </p>
+          <div className={styles.actions}>
+            <a className={styles.btnGold} href={`tel:${site.phoneTel}`}>
+              Call {site.phoneDisplay}
+            </a>
+            <Link className={styles.btnGhost} href="/contact#quote">
+              Request a claim callback
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <section className={styles.section} aria-labelledby="scope-title">
         <div className={styles.wrap}>
           <div className={styles.sectionHead}>
-            <p className={styles.eyebrow}>Residential scope</p>
-            <h2 id="scope-title">The work this service is being built to cover.</h2>
+            <p className={styles.eyebrow}>Offered from day one</p>
+            <h2 id="scope-title">Seven services, all handled here.</h2>
             <p className={styles.lede}>
-              Fire and water lead. Mold, storm damage, cleanup, reconstruction, and insurance-claim
-              help sit with them. The list below is the intended residential scope, written as a
-              service, not as jobs already photographed.
+              In-house from first call to final rebuild. No partner company is handed the job.
             </p>
           </div>
           <ul className={styles.cardGrid}>
-            {groups.map((group) => (
-              <li key={group.title}>
+            {services.map((service) => (
+              <li key={service.title}>
                 <article className={styles.card}>
-                  <h3>{group.title}</h3>
-                  <p>{group.body}</p>
+                  <h3>{service.title}</h3>
+                  <p>{service.body}</p>
                 </article>
               </li>
             ))}
           </ul>
-          <p className={styles.tbdBlock}>
-            [Which lines are in-house and which use a partner TBD. Specialty cleaning — air ducts,
-            biohazard, trauma, and vandalism — is not offered on this page until it is confirmed.]
-            [Equipment list TBD]
-          </p>
         </div>
       </section>
 
-      <section className={styles.sectionAlt} aria-labelledby="wait-title">
+      <section className={styles.sectionAlt} aria-labelledby="insurance-title">
         <div className={`${styles.wrap} ${styles.two}`}>
           <div>
-            <p className={styles.eyebrow}>While you wait</p>
-            <h2 id="wait-title">A few things that keep a bad day from getting worse.</h2>
+            <p className={styles.eyebrow}>Insurance-claim help</p>
+            <h2 id="insurance-title">We work directly with the insurance company.</h2>
+            <p className={styles.lede}>
+              Woodfield works directly with insurance companies and helps homeowners with claims.
+              The same in-house team that takes the emergency call carries the job through the
+              rebuild.
+            </p>
+            <div className={styles.actions}>
+              <a className={styles.btn} href={`tel:${site.phoneTel}`}>
+                Call {site.phoneDisplay}
+              </a>
+            </div>
+          </div>
+          <div>
+            <p className={styles.eyebrow}>While you wait for us</p>
+            <h2>A few things that keep a bad day from getting worse.</h2>
             <ul className={styles.waitList}>
               <li>If it is safe, stop the water at the source. Stay out of standing water and away from damaged electrical equipment.</li>
               <li>Keep people and pets out of the affected rooms.</li>
               <li>Photograph the damage before anything is thrown away.</li>
-              <li>Start the insurance claim, and keep notes on who you speak with.</li>
-              <li>Call Woodfield for a consult. We will not quote an arrival time until hours are confirmed.</li>
+              <li>
+                Call {site.phoneDisplay}. Emergency calls are answered 24/7. Keep notes on the
+                insurance conversations you have already had.
+              </li>
             </ul>
           </div>
-          <div>
-            <p className={styles.eyebrow}>Insurance</p>
-            <h2>Help with the paperwork, not a promise about the carrier.</h2>
-            <p className={styles.lede}>
-              We can document the damage, prepare a scope and invoices, and help you organize what
-              the carrier asks for. Self-pay is also a conversation when insurance is not the path.
-            </p>
-            <p className={styles.note}>
-              <span className={styles.tbd}>
-                [What Woodfield will not do on a claim, and whether the company is on any insurer
-                panel, TBD. Financing is not offered here.]
-              </span>
-            </p>
-          </div>
         </div>
       </section>
 
-      <section className={styles.section} aria-labelledby="recover-title">
+      <section className={styles.section} aria-labelledby="photos-title">
         <div className={styles.wrap}>
-          <div className={styles.sectionHead}>
-            <p className={styles.eyebrow}>Order of work</p>
-            <h2 id="recover-title">Assess, secure, clean, restore.</h2>
-            <p className={styles.lede}>
-              This is the order a residential loss usually has to follow. It is not a guarantee of
-              speed, and it is not a claim that every step is already staffed overnight.
-            </p>
-          </div>
-          <ol className={styles.steps}>
-            {steps.map((step, index) => (
-              <li key={step.title}>
-                <span className={styles.stepNum} aria-hidden="true">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <div>
-                  <h3>{step.title}</h3>
-                  <p>{step.body}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className={styles.sectionAlt} aria-labelledby="open-title">
-        <div className={styles.wrap}>
-          <div className={styles.sectionHead}>
-            <p className={styles.eyebrow}>Still being confirmed</p>
-            <h2 id="open-title">What this page will not invent.</h2>
-          </div>
-          <ul className={styles.serviceList}>
-            <li>
-              <h3>Certifications</h3>
-              <p className={styles.tbd}>[IICRC or other restoration credentials TBD]</p>
-            </li>
-            <li>
-              <h3>Insurance and bonding for this work</h3>
-              <p className={styles.tbd}>[Restoration insurance and bonding TBD]</p>
-            </li>
-            <li>
-              <h3>Hours</h3>
-              <p className={styles.tbd}>[Hours, including nights and weekends, TBD]</p>
-              <p>Emergency calls use the same area as the rest of the company: {site.serviceArea}</p>
-            </li>
-            <li>
-              <h3>Project photos</h3>
-              <p className={styles.tbd}>[Disaster-recovery project photos TBD — none are published, because this is a new service.]</p>
-            </li>
-          </ul>
-          <div className={styles.actions}>
-            <Link className={styles.btn} href="/contact#quote">
-              Request a claim callback
-            </Link>
-          </div>
+          <p className={styles.eyebrow}>Project photos</p>
+          <h2 id="photos-title">No disaster-recovery photos are published yet.</h2>
+          <p className={styles.lede}>
+            <span className={styles.tbd}>[Disaster-recovery project photos TBD]</span>
+          </p>
         </div>
       </section>
     </main>

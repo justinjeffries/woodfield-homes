@@ -68,7 +68,7 @@ export function businessJsonLd() {
             "@type": "Service",
             name: "Disaster recovery",
             description:
-              "Fire, smoke, water, mold, and storm damage cleanup and reconstruction, with insurance-claim help. A new offering.",
+              "In-house, 24/7 disaster recovery: water removal and drying, fire and smoke cleanup, mold remediation, storm damage, board-up and tarping, contents cleaning, and rebuilding. Woodfield works directly with insurance companies and helps homeowners with claims.",
           },
         },
       ],
@@ -76,7 +76,12 @@ export function businessJsonLd() {
   };
 }
 
-export function serviceJsonLd(name: string, description: string, path: string) {
+export function serviceJsonLd(
+  name: string,
+  description: string,
+  path: string,
+  extra: Record<string, unknown> = {},
+) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -85,5 +90,6 @@ export function serviceJsonLd(name: string, description: string, path: string) {
     url: `${site.url}${path}`,
     provider: { "@id": `${site.url}/#business` },
     areaServed,
+    ...extra,
   };
 }
