@@ -97,8 +97,7 @@ export default function HomePage() {
             ))}
           </ul>
           <p className={styles.note}>
-            Disaster recovery emergencies are answered 24/7. <span className={styles.tbd}>[Hours TBD]</span>{" "}
-            for ordinary office visits.
+            Office hours are {site.officeHours}. {site.anytimeLine}
           </p>
         </div>
       </section>
@@ -270,8 +269,8 @@ export default function HomePage() {
             <h2 id="quote-title">Tell us what you are planning.</h2>
             <p className={styles.ledeLight}>
               A new home, a concrete project, or help after fire or water damage. Call{" "}
-              <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a> or send a note.{" "}
-              <span className={styles.tbdLight}>[Hours TBD]</span> — we will confirm the best time to talk.
+              <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a> or send a note. Office hours are{" "}
+              {site.officeHours}. {site.anytimeLine}
             </p>
           </div>
           <ContactForm id="home-quote" />

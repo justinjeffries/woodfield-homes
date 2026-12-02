@@ -36,7 +36,9 @@ export default function ContactPage() {
               </div>
               <div>
                 <dt>Hours</dt>
-                <dd className={styles.tbd}>[Hours TBD]</dd>
+                <dd>
+                  {site.officeHours}. {site.anytimeLine}
+                </dd>
               </div>
               <div>
                 <dt>License</dt>
@@ -65,8 +67,8 @@ export default function ContactPage() {
           <div>
             <h2>Request a quote</h2>
             <p className={styles.lede}>
-              Tell us the service, how you prefer to be reached, and what you need.{" "}
-              <span className={styles.tbd}>[Hours TBD]</span>
+              Tell us the service, how you prefer to be reached, and what you need. Office hours are{" "}
+              {site.officeHours}. {site.anytimeLine}
             </p>
             <ContactForm id="quote" />
           </div>

@@ -39,6 +39,13 @@ export function businessJsonLd() {
       addressCountry: site.country,
     },
     areaServed,
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "08:00",
+      closes: "17:00",
+      description: "Office hours, America/New_York",
+    },
     sameAs: [site.facebook, site.houzz, site.bbb],
     hasOfferCatalog: {
       "@type": "OfferCatalog",

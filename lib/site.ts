@@ -8,6 +8,8 @@ export const site = {
     "Serving greater Louisville and communities within about 100 miles of Sellersburg, Indiana, across Kentucky and Southern Indiana.",
   phoneDisplay: "(502) 817-3915",
   phoneTel: "+15028173915",
+  officeHours: "Monday–Friday, 8:00 AM–5:00 PM Eastern",
+  anytimeLine: "Call anytime, 24/7, for disaster recovery, job quotes, and active projects.",
   street: "6452 W Highway 146",
   city: "Crestwood",
   region: "KY",

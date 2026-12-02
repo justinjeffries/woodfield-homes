@@ -26,7 +26,8 @@ export function Footer() {
             <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
           </address>
           <p className={styles.muted}>[Email TBD]</p>
-          <p className={styles.muted}>[Hours TBD]</p>
+          <p className={styles.muted}>{site.officeHours}.</p>
+          <p className={styles.muted}>{site.anytimeLine}</p>
           <p className={styles.muted}>[License number TBD]</p>
         </div>
         <div>

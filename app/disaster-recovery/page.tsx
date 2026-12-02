@@ -78,9 +78,8 @@ export default function DisasterPage() {
           <p className={styles.ledeLight}>
             Call{" "}
             <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
-            . A person at Woodfield answers emergency disaster calls any hour. This is not an
-            arrival-time promise, and ordinary office visits are still{" "}
-            <span className={styles.tbdLight}>[Hours TBD]</span>.
+            . Office hours are {site.officeHours}. {site.anytimeLine} This is not an arrival-time
+            promise.
           </p>
           <div className={styles.actions}>
             <a className={styles.btnGold} href={`tel:${site.phoneTel}`}>
