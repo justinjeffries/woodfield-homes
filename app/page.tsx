@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ContactForm } from "@/components/ContactForm";
 import { Gallery } from "@/components/Gallery";
 import { Testimonials } from "@/components/Testimonials";
-import { homeGallery, photos } from "@/lib/images";
+import { disasterStock, homeGallery, photos } from "@/lib/images";
 import { pageMeta } from "@/lib/meta";
 import { site } from "@/lib/site";
 import styles from "@/components/site.module.css";
@@ -35,6 +35,7 @@ const serviceCards = [
     body: "Water removal and drying, fire and smoke cleanup, mold remediation, storm damage, board-up and tarping, contents cleaning, and rebuilding. In-house, 24/7, and we work directly with your insurance company.",
     href: "/disaster-recovery",
     label: "See disaster recovery",
+    photo: disasterStock.burnedBrickRoof,
   },
 ];
 
@@ -88,6 +89,20 @@ export default function HomePage() {
             {serviceCards.map((card) => (
               <li key={card.href}>
                 <article className={styles.card}>
+                  {"photo" in card && card.photo ? (
+                    <figure>
+                      <div className={styles.cardMedia}>
+                        <Image
+                          src={card.photo.src}
+                          alt={card.photo.alt}
+                          fill
+                          sizes="(max-width: 720px) 100vw, 33vw"
+                          className={styles.photo}
+                        />
+                      </div>
+                      <figcaption className={styles.stockNote}>{card.photo.caption}</figcaption>
+                    </figure>
+                  ) : null}
                   <p className={styles.cardNum}>{card.num}</p>
                   <h3>{card.title}</h3>
                   <p>{card.body}</p>

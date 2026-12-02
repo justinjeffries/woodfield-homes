@@ -1,6 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
+import { disasterStock } from "@/lib/images";
 import { pageMeta } from "@/lib/meta";
 import { serviceJsonLd } from "@/lib/schema";
 import { site } from "@/lib/site";
@@ -10,30 +12,37 @@ const services = [
   {
     title: "Water removal and drying",
     body: "Standing water is removed and the structure is dried after a leak, overflow, or flood.",
+    photo: disasterStock.floodedRoom,
   },
   {
     title: "Fire and smoke cleanup",
     body: "Smoke and fire residue are cleaned from the house after a fire.",
+    photo: disasterStock.smokeKitchen,
   },
   {
     title: "Mold remediation",
     body: "Mold is remediated as part of the same in-house restoration work.",
+    photo: disasterStock.moldInspection,
   },
   {
     title: "Storm damage",
     body: "Homes opened up or soaked by a storm are secured and put back in order.",
+    photo: disasterStock.collapsedCeiling,
   },
   {
     title: "Board-up and tarping",
     body: "Openings are boarded and roofs are tarped so the weather stays out.",
+    photo: disasterStock.fireDamagedRoof,
   },
   {
     title: "Contents cleaning",
     body: "Belongings that can be saved are cleaned, not only the structure around them.",
+    photo: disasterStock.ceilingInspection,
   },
   {
     title: "Rebuilding and reconstruction",
     body: "The same team rebuilds the home after the emergency work is done.",
+    photo: disasterStock.tileRebuild,
   },
 ];
 
@@ -67,6 +76,7 @@ export default function DisasterPage() {
         title="From the first call to the final rebuild."
         lede="Water, fire and smoke, mold, and storm damage are handled in-house. One Woodfield team stays on the job from the emergency through the reconstruction, and works directly with your insurance company on the claim."
         path="Disaster Recovery"
+        photo={disasterStock.burnedBrickRoof}
       >
         <p className={styles.noteLight}>{site.serviceArea}</p>
       </PageHero>
@@ -99,12 +109,26 @@ export default function DisasterPage() {
             <h2 id="scope-title">Seven services, all handled here.</h2>
             <p className={styles.lede}>
               In-house from first call to final rebuild. No partner company is handed the job.
+              The photos are stock images of this kind of damage and work. They are not Woodfield
+              projects.
             </p>
           </div>
           <ul className={styles.cardGrid}>
             {services.map((service) => (
               <li key={service.title}>
                 <article className={styles.card}>
+                  <figure>
+                    <div className={styles.cardMedia}>
+                      <Image
+                        src={service.photo.src}
+                        alt={service.photo.alt}
+                        fill
+                        sizes="(max-width: 720px) 100vw, (max-width: 960px) 50vw, 30vw"
+                        className={styles.photo}
+                      />
+                    </div>
+                    <figcaption className={styles.stockNote}>{service.photo.caption}</figcaption>
+                  </figure>
                   <h3>{service.title}</h3>
                   <p>{service.body}</p>
                 </article>
@@ -130,6 +154,20 @@ export default function DisasterPage() {
               </a>
             </div>
           </div>
+          <figure className={styles.figure}>
+            <div className={styles.frame}>
+              <Image
+                src={disasterStock.clipboard.src}
+                alt={disasterStock.clipboard.alt}
+                fill
+                sizes="(max-width: 960px) 100vw, 46vw"
+                className={styles.photo}
+              />
+            </div>
+            <figcaption>{disasterStock.clipboard.caption}</figcaption>
+          </figure>
+        </div>
+        <div className={`${styles.wrap} ${styles.follow}`}>
           <div>
             <p className={styles.eyebrow}>While you wait for us</p>
             <h2>A few things that keep a bad day from getting worse.</h2>

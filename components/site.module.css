@@ -226,6 +226,32 @@
   height: 100%;
 }
 
+.card figure {
+  margin: 0;
+}
+
+.cardMedia {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  margin: -1.35rem -1.25rem 0.15rem;
+  overflow: hidden;
+  background: #e4dccb;
+}
+
+.cardMedia img {
+  object-fit: cover;
+}
+
+.stockNote {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+}
+
+.follow {
+  margin-top: 2.5rem;
+}
+
 .cardNum,
 .stepNum {
   font-family: var(--serif);

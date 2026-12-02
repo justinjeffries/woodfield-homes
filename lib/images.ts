@@ -133,3 +133,93 @@ export const constructionGallery: Photo[] = [
 ];
 
 export const concreteGallery: Photo[] = [photos.whiteRanch, photos.porch, photos.grayRanch, photos.darkRanch];
+
+/** Stock illustrations. Captions must not describe these as Woodfield jobs. */
+const stockCaption = "Stock photo — not a Woodfield project";
+
+export const disasterStock = {
+  fireDamagedRoof: {
+    src: "/images/disaster/fire-damaged-roof-exterior.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a house exterior with a fire-damaged roof and charred framing",
+    caption: stockCaption,
+  },
+  ceilingInspection: {
+    src: "/images/disaster/technician-inspecting-ceiling.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a technician inspecting a water-damaged ceiling with a tablet",
+    caption: stockCaption,
+  },
+  burnedBrickRoof: {
+    src: "/images/disaster/burned-roof-brick-house.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a brick house with a burned-out roof open to the sky",
+    caption: stockCaption,
+  },
+  smokeKitchen: {
+    src: "/images/disaster/smoke-damaged-kitchen.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a kitchen damaged by fire and smoke",
+    caption: stockCaption,
+  },
+  floodedRoom: {
+    src: "/images/disaster/flooded-room-hardwood.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a flooded room with a buckled hardwood floor",
+    caption: stockCaption,
+  },
+  wallLeak: {
+    src: "/images/disaster/water-leak-opened-wall.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a water leak behind opened drywall, with a bucket and a sponge",
+    caption: stockCaption,
+  },
+  collapsedCeiling: {
+    src: "/images/disaster/collapsed-ceiling-debris.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a living room with a collapsed ceiling and debris after water or storm damage",
+    caption: stockCaption,
+  },
+  moldCeiling: {
+    src: "/images/disaster/mold-on-ceiling.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of mold growing in the corner of a ceiling",
+    caption: stockCaption,
+  },
+  moldInspection: {
+    src: "/images/disaster/mold-inspection-protective-suit.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a worker in a protective suit inspecting mold-stained walls",
+    caption: stockCaption,
+  },
+  clipboard: {
+    src: "/images/disaster/contractor-clipboard-paperwork.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a contractor with a clipboard reviewing paperwork",
+    caption: stockCaption,
+  },
+  pipeRepair: {
+    src: "/images/disaster/pipe-repair-opened-wall.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a technician repairing a pipe behind opened drywall",
+    caption: stockCaption,
+  },
+  tileRebuild: {
+    src: "/images/disaster/tile-installation-rebuild.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Stock photo of a worker installing wall tile during a rebuild",
+    caption: stockCaption,
+  },
+} satisfies Record<string, Photo>;
