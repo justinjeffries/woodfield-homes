@@ -109,8 +109,6 @@ export default function DisasterPage() {
             <h2 id="scope-title">Seven services, all handled here.</h2>
             <p className={styles.lede}>
               In-house from first call to final rebuild. No partner company is handed the job.
-              The photos are stock images of this kind of damage and work. They are not Woodfield
-              projects.
             </p>
           </div>
           <ul className={styles.cardGrid}>
@@ -127,7 +125,6 @@ export default function DisasterPage() {
                         className={styles.photo}
                       />
                     </div>
-                    <figcaption className={styles.stockNote}>{service.photo.caption}</figcaption>
                   </figure>
                   <h3>{service.title}</h3>
                   <p>{service.body}</p>
@@ -164,7 +161,6 @@ export default function DisasterPage() {
                 className={styles.photo}
               />
             </div>
-            <figcaption>{disasterStock.clipboard.caption}</figcaption>
           </figure>
         </div>
         <div className={`${styles.wrap} ${styles.follow}`}>

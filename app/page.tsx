@@ -100,7 +100,6 @@ export default function HomePage() {
                           className={styles.photo}
                         />
                       </div>
-                      <figcaption className={styles.stockNote}>{card.photo.caption}</figcaption>
                     </figure>
                   ) : null}
                   <p className={styles.cardNum}>{card.num}</p>

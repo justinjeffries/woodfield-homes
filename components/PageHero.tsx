@@ -48,7 +48,7 @@ export function PageHero({
                 className={styles.photo}
               />
             </div>
-            <figcaption>{photo.caption}</figcaption>
+            {photo.caption ? <figcaption>{photo.caption}</figcaption> : null}
           </figure>
         ) : null}
       </div>
