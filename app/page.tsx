@@ -25,7 +25,7 @@ const serviceCards = [
   {
     num: "02",
     title: "Residential concrete",
-    body: "Driveways, patios, sidewalks, and other residential flatwork, on its own or as part of a home we are building.",
+    body: "Driveways, patios, sidewalks, foundations, garage slabs, stamped and decorative concrete, repairs, and retaining walls. Concrete work on its own — no home build required.",
     href: "/residential-concrete",
     label: "Plan a pour",
   },

@@ -58,7 +58,8 @@ export function businessJsonLd() {
           itemOffered: {
             "@type": "Service",
             name: "Residential concrete",
-            description: "Driveways, patios, sidewalks, and other residential flatwork.",
+            description:
+              "Standalone residential concrete: driveways, patios, sidewalks, foundations, garage slabs, stamped and decorative concrete, repairs, and retaining walls. No home build required.",
           },
         },
         {
